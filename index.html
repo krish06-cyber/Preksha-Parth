@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Preksha’s Baby Shower</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Serif+Display&family=Great+Vibes&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+
+    <!-- =========================================
+         BACKGROUND
+    ========================================== -->
+
+    <div class="ambient ambient-one"></div>
+    <div class="ambient ambient-two"></div>
+    <div class="ambient ambient-three"></div>
+
+    <!-- Falling petals -->
+    <div id="petalContainer"></div>
+
+    <!-- =========================================
+         ENTRY POPUP
+    ========================================== -->
+
+    <div class="entry-overlay" id="entryOverlay">
+
+        <div class="popup-sparkle sparkle-1">✦</div>
+        <div class="popup-sparkle sparkle-2">✧</div>
+        <div class="popup-sparkle sparkle-3">✦</div>
+
+        <div class="entry-card">
+
+            <div class="popup-flower flower-left">🌸</div>
+            <div class="popup-flower flower-right">🌷</div>
+
+            <div class="mini-crown">✦ ✧ ✦</div>
+
+            <p class="popup-small">
+                You Are Invited To
+            </p>
+
+            <h2>
+                A Beautiful
+                <span>Celebration</span>
+            </h2>
+
+            <div class="popup-divider">
+                <span></span>
+                ♥
+                <span></span>
+            </div>
+
+            <p class="popup-description">
+                Come celebrate the sweetest beginning
+                with Preksha & Parth.
+            </p>
+
+            <button class="enter-btn" id="enterBtn">
+                <span>Enter Invitation</span>
+                <b>♡</b>
+            </button>
+
+            <div class="popup-bottom">
+                With Love & Joy
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- =========================================
+         MAIN WEBSITE
+    ========================================== -->
+
+    <main class="page">
+
+        <!-- =====================================
+             HERO
+        ====================================== -->
+
+        <section class="hero">
+
+            <div class="hero-orbit orbit-one"></div>
+            <div class="hero-orbit orbit-two"></div>
+
+            <div class="floating-butterfly butterfly-one">🦋</div>
+            <div class="floating-butterfly butterfly-two">🦋</div>
+
+            <div class="hero-flower hero-flower-left">
+                🌸
+            </div>
+
+            <div class="hero-flower hero-flower-right">
+                🌷
+            </div>
+
+            <div class="hero-content reveal">
+
+                <div class="top-ornament">
+                    <span></span>
+                    <i>✦</i>
+                    <span></span>
+                </div>
+
+                <p class="welcome-text">
+                    Welcome To
+                </p>
+
+                <h1>
+                    Preksha’s
+                    <strong>Baby Shower</strong>
+                </h1>
+
+                <div class="gold-heart">
+                    ♡
+                </div>
+
+                <p class="honoring">
+                    Honoring parents-to-be
+                </p>
+
+                <h2 class="parents">
+                    Preksha <em>&</em> Parth
+                </h2>
+
+                <div class="hero-line">
+                    <span></span>
+                    <b>✦</b>
+                    <span></span>
+                </div>
+
+            </div>
+
+
+            <!-- Hero image -->
+            <div class="hero-photo reveal">
+
+                <div class="photo-glow"></div>
+
+                <div class="photo-frame">
+
+                    <div class="photo-corner corner-tl"></div>
+                    <div class="photo-corner corner-tr"></div>
+                    <div class="photo-corner corner-bl"></div>
+                    <div class="photo-corner corner-br"></div>
+
+                    <img src="one.jpg" alt="Preksha's Baby Shower">
+
+                </div>
+
+                <div class="photo-tag">
+                    <span>♥</span>
+                    A day filled with love
+                    <span>♥</span>
+                </div>
+
+            </div>
+
+            <div class="scroll-hint">
+                <span>Scroll to discover</span>
+                <i></i>
+            </div>
+
+        </section>
+
+
+        <!-- =====================================
+             DATE SECTION
+        ====================================== -->
+
+        <section class="date-section">
+
+            <div class="section-number">
+                01
+            </div>
+
+            <div class="section-heading reveal">
+
+                <span class="eyebrow">
+                    A Day To Remember
+                </span>
+
+                <h2>
+                    Save The Date
+                </h2>
+
+                <div class="heading-ornament">
+                    <span></span>
+                    ✦
+                    <span></span>
+                </div>
+
+            </div>
+
+
+            <!-- Scratch card -->
+
+            <div class="scratch-wrapper reveal">
+
+                <div class="scratch-card">
+
+                    <div class="scratch-background">
+
+                        <div class="date-watercolor"></div>
+
+                        <div class="date-content">
+
+                            <p class="date-day">
+                                Sunday
+                            </p>
+
+                            <div class="date-number">
+                                30
+                            </div>
+
+                            <p class="date-month">
+                                August 2026
+                            </p>
+
+                            <div class="date-divider">
+                                <span></span>
+                                ♥
+                                <span></span>
+                            </div>
+
+                            <p class="date-time">
+                                time : 11 Am Onwards
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- Actual scratch canvas -->
+                    <canvas id="scratchCanvas"></canvas>
+
+                    <div class="scratch-message">
+                        <span class="scratch-icon">✦</span>
+
+                        <strong>
+                            Scratch To Reveal
+                        </strong>
+
+                        <small>
+                            the special date
+                        </small>
+
+                        <div class="scratch-coin">
+                            ♥
+                        </div>
+                    </div>
+
+                </div>
+
+                <p class="scratch-note">
+                    <span>✦</span>
+                    Scratch gently with your finger
+                    <span>✦</span>
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================
+             IMAGE / STORY SECTION
+        ====================================== -->
+
+        <section class="story-section">
+
+            <div class="story-shape shape-left"></div>
+            <div class="story-shape shape-right"></div>
+
+            <div class="section-number">
+                02
+            </div>
+
+            <div class="story-grid">
+
+                <div class="story-photo reveal">
+
+                    <div class="image-decoration"></div>
+
+                    <img src="two.jpg"
+                         alt="Baby Shower Celebration">
+
+                    <div class="image-caption">
+                        <span>✦</span>
+                        A little miracle is on the way
+                        <span>✦</span>
+                    </div>
+
+                </div>
+
+
+                <div class="story-content reveal">
+
+                    <span class="eyebrow">
+                        A New Chapter Begins
+                    </span>
+
+                    <h2>
+                        Love grows
+                        <em>here.</em>
+                    </h2>
+
+                    <div class="story-line"></div>
+
+                    <p>
+                        A beautiful day becomes even more
+                        special when shared with the people
+                        who mean the most.
+                    </p>
+
+                    <div class="mini-flowers">
+                        🌿
+                        <span>✦</span>
+                        🌸
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================
+             VENUE SECTION
+        ====================================== -->
+
+        <section class="venue-section">
+
+            <div class="section-number">
+                03
+            </div>
+
+            <div class="section-heading reveal">
+
+                <span class="eyebrow">
+                    Join Us There
+                </span>
+
+                <h2>
+                    VENUE
+                </h2>
+
+                <div class="heading-ornament">
+                    <span></span>
+                    ✦
+                    <span></span>
+                </div>
+
+            </div>
+
+
+            <div class="venue-card reveal">
+
+                <div class="venue-top-decoration">
+                    ✦
+                </div>
+
+                <div class="location-icon">
+                    <span>⌖</span>
+                </div>
+
+                <div class="venue-content">
+
+                    <p>
+                        Evening post, Shivalik yash complex,<br>
+                        111, 132 Feet Ring Rd,<br>
+                        Opp. Shastrinagar BRTS Stop,<br>
+                        Sastri Nagar, Ahmedabad.
+                    </p>
+
+                </div>
+
+                <div class="venue-bottom-decoration">
+                    <span></span>
+                    ♥
+                    <span></span>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================
+             FINAL SECTION
+        ====================================== -->
+
+        <section class="final-section">
+
+            <div class="final-stars">
+                <span>✦</span>
+                <span>✧</span>
+                <span>✦</span>
+            </div>
+
+            <div class="final-content reveal">
+
+                <p class="quote">
+                    “Awaiting Your Presence”
+                </p>
+
+                <p class="with-love">
+                    With Love.
+                </p>
+
+                <h2>
+                    Sathwara Family
+                </h2>
+
+                <div class="final-ornament">
+                    🌿
+                    <span>♡</span>
+                    🌸
+                </div>
+
+            </div>
+
+            <div class="final-petal petal-a">🌸</div>
+            <div class="final-petal petal-b">🌿</div>
+            <div class="final-petal petal-c">🌷</div>
+
+        </section>
+
+    </main>
+
+
+    <!-- Floating party button -->
+
+    <button
+        class="party-button"
+        id="partyButton"
+        aria-label="Celebrate">
+        ✦
+    </button>
+
+
+    <script src="index.js"></script>
+
+</body>
+</html>
